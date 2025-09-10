@@ -34,7 +34,6 @@ return { -- Autoformat
         sh = { 'shfmt' },
         env = { 'shfmt' },
         -- Conform can also run multiple formatters sequentially
-        python = { 'isort', 'black' },
         sql = { 'sql_formatter' },
         go = { 'goimports' },
         gomod = { 'go_mod_formatter' },
