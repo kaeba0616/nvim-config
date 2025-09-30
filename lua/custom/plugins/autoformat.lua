@@ -40,13 +40,6 @@ return { -- Autoformat
         ['*'] = { 'injected' }, -- enables injected-lang formatting for all filetypes
       },
       formatters = {
-        djlint = {
-          prepend_args = {
-            '--line-break-after-multiline-tag',
-            '--max-blank-lines=1',
-          },
-          stdin = true,
-        },
         prettierd = {
           prepend_args = function(_, ctx)
             local filetype = vim.bo[ctx.buf].filetype
